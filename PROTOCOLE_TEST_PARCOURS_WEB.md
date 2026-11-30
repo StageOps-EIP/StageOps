@@ -38,7 +38,7 @@ Pour chaque tâche, relever : résultat **seul / avec aide / non terminé**, tem
 
 ## Fiche d'observation privée
 
-Conserver une fiche par session dans le suivi privé :
+Copier le [modèle de fiche d'observation](FICHE_OBSERVATION_TEST_WEB_MODELE.md) dans le suivi privé et conserver une fiche par session :
 
 - Code anonyme du participant ; métier ; niveau d'expérience ; canal de recrutement ; accord pour les notes et, séparément, pour toute citation.
 - Version testée (lien et commit), appareil, largeur d'écran si connue, conditions d'accès et données fictives utilisées.
