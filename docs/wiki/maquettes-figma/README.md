@@ -1,6 +1,6 @@
 # Visuels de la page wiki « Maquettes Figma »
 
-Images et icônes affichées dans la page [Maquettes Figma](https://github.com/StageOps-EIP/StageOps/wiki/Maquettes-Figma) du wiki.
+Source Markdown (`Maquettes-Figma.md`), images et icônes de la page [Maquettes Figma](https://github.com/StageOps-EIP/StageOps/wiki/Maquettes-Figma) du wiki.
 
 - `vitrine-apercu.png`, `produit-apercu.png`, `produit-design-system.png` : aperçus des fichiers Figma.
 - `iconographie-figma.png`, `icones-apercu.png` : planche des 27 icônes métier.
