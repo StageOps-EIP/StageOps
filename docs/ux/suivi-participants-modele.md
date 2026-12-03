@@ -1,6 +1,6 @@
 # Modèle de suivi privé des participants
 
-Copier ce tableau dans le suivi **privé**. Ne jamais committer une copie remplie dans le dépôt public. Les tâches et observations d'une session vont dans la [fiche de test Web](https://github.com/StageOps-EIP/StageOps-web-app/blob/docs/41-protocole-test-ux/docs/ux/fiche-test-template.md), selon le [protocole unique du round 1](https://github.com/StageOps-EIP/StageOps-web-app/blob/docs/41-protocole-test-ux/docs/ux/protocole-round1.md).
+Copier ce tableau dans le suivi **privé**. Ne jamais committer une copie remplie dans le dépôt public. Les tâches et observations d'une session vont dans `docs/ux/fiche-test-template.md`, selon `docs/ux/protocole-round1.md`, tous deux proposés dans la [PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10).
 
 | Élément | À renseigner dans le suivi privé |
 | --- | --- |

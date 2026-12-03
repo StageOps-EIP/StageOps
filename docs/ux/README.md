@@ -1,6 +1,6 @@
 # Tests externes des parcours Web
 
-Ce dossier complète le [protocole du round 1](https://github.com/StageOps-EIP/StageOps-web-app/blob/docs/41-protocole-test-ux/docs/ux/protocole-round1.md) préparé dans [la PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10). Ce protocole est la **seule référence pour les consignes, tâches, durées et critères de réussite** du round 1 de [l'issue #41](https://github.com/StageOps-EIP/StageOps/issues/41). La [fiche de test Web](https://github.com/StageOps-EIP/StageOps-web-app/blob/docs/41-protocole-test-ux/docs/ux/fiche-test-template.md) recueille les observations de chaque session.
+Ce dossier complète le [protocole du round 1 de la PR Web #10](https://github.com/StageOps-EIP/StageOps-web-app/pull/10), dans `docs/ux/protocole-round1.md`. Ce protocole est la **seule référence pour les consignes, tâches, durées et critères de réussite** du round 1 de [l'issue #41](https://github.com/StageOps-EIP/StageOps/issues/41). La fiche `docs/ux/fiche-test-template.md` de la même PR recueille les observations de chaque session.
 
 Ce dossier traite uniquement le recrutement, le consentement et la publication des résultats. Il ne décrit pas un second scénario de test. L'existence de ces documents ne signifie pas qu'un test a eu lieu.
 
